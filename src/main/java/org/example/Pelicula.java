@@ -1,19 +1,20 @@
 package org.example;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.Id;
-import jakarta.persistence.Table;
+import jakarta.persistence.*;
 
 @Entity
 @Table(name = "peliculas")
 public class Pelicula {
 
     @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer id;
+
     private String titulo;
     private String genero;
     private Integer anio;
 
+    // Getters y Setters
     public Integer getId() {
         return id;
     }

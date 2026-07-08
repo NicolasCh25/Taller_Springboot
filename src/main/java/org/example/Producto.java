@@ -6,11 +6,8 @@ public class Producto {
     private String name;
     private double precio;
 
-    // Constructor vacío
     public Producto() {
     }
-
-    // Getters y Setters
 
     public int getId() {
         return id;
